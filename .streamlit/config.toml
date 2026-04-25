@@ -1,0 +1,7 @@
+# 關閉遙測，避免首次啟動卡在 Email / 隱私說明
+# 文件：https://docs.streamlit.io/develop/api-reference/configuration/config.toml
+[browser]
+gatherUsageStats = false
+
+[server]
+headless = true
